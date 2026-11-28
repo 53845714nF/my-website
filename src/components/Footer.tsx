@@ -6,7 +6,7 @@ export default function Footer() {
   const { t } = useLanguage();
 
   return (
-    <footer className="border-t border-gray-200 dark:border-gray-800 px-4 py-8 text-sm text-gray-600 dark:text-gray-400">
+    <footer className="border-t border-gray-200 dark:border-gray-800 px-4 pt-8 pb-[calc(5.5rem+env(safe-area-inset-bottom))] md:pb-8 text-sm text-gray-600 dark:text-gray-400">
       <div className="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between gap-3 text-center">
         <p>© {new Date().getFullYear()} Sebastian Feustel</p>
         <p>{t.footer.built}</p>
