@@ -5,6 +5,20 @@ html {
   scroll-behavior: smooth;
 }
 
+/* Site components render into the light DOM; their hosts add no box of their own. */
+skip-link,
+site-navbar,
+hero-section,
+typing-text,
+about-section,
+experience-section,
+skills-section,
+projects-section,
+project-card,
+site-footer {
+  display: contents;
+}
+
 /* Hero word rotation */
 @keyframes word-in {
   from {

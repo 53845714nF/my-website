@@ -95,7 +95,18 @@
     </script>
   </head>
   <body>
-    <div id="root"></div>
+    <div class="relative overflow-clip bg-white dark:bg-gray-900 text-gray-900 dark:text-white transition-colors duration-300 min-h-screen">
+      <skip-link></skip-link>
+      <site-navbar></site-navbar>
+      <main id="main" tabindex="-1" class="focus:outline-none">
+        <section id="home"><hero-section></hero-section></section>
+        <section id="about"><about-section></about-section></section>
+        <section id="experience"><experience-section></experience-section></section>
+        <section id="skills"><skills-section></skills-section></section>
+        <section id="projects"><projects-section></projects-section></section>
+      </main>
+      <site-footer></site-footer>
+    </div>
     <noscript>
       <h1>Sebastian Feustel | Platform, DevOps &amp; Security Engineer</h1>
       <p>Platform, DevOps &amp; security engineer focusing on Linux, containers, CI/CD and infrastructure as code.</p>
@@ -105,6 +116,6 @@
         <a href="https://github.com/53845714nF">GitHub</a>
       </p>
     </noscript>
-    <script type="module" src="/src/main.tsx"></script>
+    <script type="module" src="/src/main.ts"></script>
   </body>
 </html>

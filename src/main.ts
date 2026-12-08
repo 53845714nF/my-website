@@ -1,0 +1,11 @@
+import "./index.css";
+import "./state/theme";
+import "./state/language";
+import "./components/SkipLink";
+import "./components/Navbar";
+import "./components/Hero";
+import "./components/about/About";
+import "./components/experience/Experience";
+import "./components/skills/Skills";
+import "./components/projects/Projects";
+import "./components/Footer";

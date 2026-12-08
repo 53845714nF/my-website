@@ -1,6 +1,5 @@
 import { createHash } from 'node:crypto'
 import { defineConfig, type Plugin } from 'vite'
-import react from '@vitejs/plugin-react'
 import tailwindcss from '@tailwindcss/vite'
 
 /**
@@ -43,7 +42,6 @@ function contentSecurityPolicy(): Plugin {
 // https://vite.dev/config/
 export default defineConfig({
   plugins: [
-    react(),
     tailwindcss(),
     contentSecurityPolicy(),
   ],

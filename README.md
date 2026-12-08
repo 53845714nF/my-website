@@ -1,6 +1,6 @@
 # Personal Portfolio Website
 
-A modern, responsive portfolio website built with React, TypeScript, and Tailwind CSS.
+A modern, responsive portfolio website built with Web Components (Lit), TypeScript, and Tailwind CSS.
 Features a clean design with dark mode support, smooth animations, and an engaging user experience.
 
 ## Features
@@ -14,9 +14,9 @@ Features a clean design with dark mode support, smooth animations, and an engagi
 
 ## Tech Stack
 
-- **Frontend Framework**: React 19
+- **Components**: Web Components with Lit 3 (light DOM)
 - **Language**: TypeScript
 - **Styling**: Tailwind CSS 4
 - **Build Tool**: Vite
-- **Icons**: React Icons
+- **Icons**: Font Awesome Free, inlined as SVG
 - **Code Quality**: ESLint
