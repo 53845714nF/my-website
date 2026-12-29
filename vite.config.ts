@@ -41,6 +41,11 @@ function contentSecurityPolicy(): Plugin {
 
 // https://vite.dev/config/
 export default defineConfig({
+  build: {
+    rolldownOptions: {
+      input: ['index.html', 'datenschutz/index.html'],
+    },
+  },
   plugins: [
     tailwindcss(),
     contentSecurityPolicy(),

@@ -14,6 +14,10 @@ const en = {
     description:
       "Platform, DevOps & security engineer with a background in Linux, containers, CI/CD and infrastructure as code. Experience, skills and projects.",
   },
+  privacyMeta: {
+    title: "Privacy Policy | Sebastian Feustel",
+    description: "Privacy policy for www.sebastian-feustel.de",
+  },
   nav: {
     home: "Home",
     about: "About",
@@ -60,8 +64,8 @@ const en = {
     website: "Website",
   },
   footer: {
-    built: "Built & deployed via GitHub Actions",
     source: "Source on GitHub",
+    privacy: "Privacy",
   },
 };
 
@@ -72,6 +76,10 @@ const de: Translation = {
     title: "Sebastian Feustel | Platform, DevOps & Security Engineer",
     description:
       "Platform-, DevOps- & Security-Engineer mit Schwerpunkt Linux, Container, CI/CD und Infrastructure as Code. Berufserfahrung, Skills und Projekte.",
+  },
+  privacyMeta: {
+    title: "Datenschutzerklärung | Sebastian Feustel",
+    description: "Datenschutzerklärung für www.sebastian-feustel.de",
   },
   nav: {
     home: "Start",
@@ -119,8 +127,8 @@ const de: Translation = {
     website: "Website",
   },
   footer: {
-    built: "Gebaut & deployed via GitHub Actions",
     source: "Quellcode auf GitHub",
+    privacy: "Datenschutz",
   },
 };
 

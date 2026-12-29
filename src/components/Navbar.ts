@@ -6,6 +6,10 @@ import { StoreController } from "../lib/store";
 import { language, setLanguage, t } from "../state/language";
 import { darkMode, setDarkMode } from "../state/theme";
 
+// Subpages have no sections of their own, so links lead back to the start page.
+const isHome = !document.documentElement.dataset.page;
+const sectionHref = (id: string) => (isHome ? `#${id}` : `/#${id}`);
+
 type NavLink = { id: string; label: string; icon: IconName };
 
 export class SiteNavbar extends LightElement {
@@ -16,7 +20,7 @@ export class SiteNavbar extends LightElement {
 
   constructor() {
     super();
-    this.active = "home";
+    this.active = isHome ? "home" : "";
     new StoreController(this, language, darkMode);
   }
 
@@ -65,13 +69,13 @@ export class SiteNavbar extends LightElement {
       <!-- Top bar: name, desktop links, language + theme controls -->
       <nav class="fixed top-0 w-full bg-white/80 dark:bg-gray-900/80 backdrop-blur-md shadow-md z-50" aria-label="Main">
         <div class="max-w-6xl mx-auto px-4 py-3 flex justify-between items-center">
-          <a href="#home" class="font-bold text-lg">Sebastian Feustel</a>
+          <a href=${sectionHref("home")} class="font-bold text-lg">Sebastian Feustel</a>
 
           <div class="flex items-center gap-6">
             <div class="hidden md:flex items-center gap-6">
               ${links.map(
                 (l) => html`
-                  <a href="#${l.id}" aria-current=${current(l.id)} class="hover:underline underline-offset-4 aria-[current]:underline">
+                  <a href=${sectionHref(l.id)} aria-current=${current(l.id)} class="hover:underline underline-offset-4 aria-[current]:underline">
                     ${l.label}
                   </a>
                 `,
@@ -112,7 +116,7 @@ export class SiteNavbar extends LightElement {
             return html`
               <li>
                 <a
-                  href="#${l.id}"
+                  href=${sectionHref(l.id)}
                   aria-current=${current(l.id)}
                   class="flex flex-col items-center gap-1 py-2 text-[11px] font-medium transition-colors ${isActive
                     ? "text-gray-900 dark:text-white"

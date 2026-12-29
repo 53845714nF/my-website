@@ -21,14 +21,15 @@ function setMeta(selector: string, content: string) {
 
 function applyToDocument(lang: Language) {
   const t = translations[lang];
+  const meta = document.documentElement.dataset.page === "privacy" ? t.privacyMeta : t.meta;
   document.documentElement.lang = lang;
-  document.title = t.meta.title;
-  setMeta('meta[name="description"]', t.meta.description);
-  setMeta('meta[property="og:title"]', t.meta.title);
-  setMeta('meta[property="og:description"]', t.meta.description);
+  document.title = meta.title;
+  setMeta('meta[name="description"]', meta.description);
+  setMeta('meta[property="og:title"]', meta.title);
+  setMeta('meta[property="og:description"]', meta.description);
   setMeta('meta[property="og:locale"]', lang === "de" ? "de_DE" : "en_US");
-  setMeta('meta[name="twitter:title"]', t.meta.title);
-  setMeta('meta[name="twitter:description"]', t.meta.description);
+  setMeta('meta[name="twitter:title"]', meta.title);
+  setMeta('meta[name="twitter:description"]', meta.description);
 }
 
 export const language = new Store<Language>(detectLanguage());

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="de" data-page="privacy">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Datenschutzerklärung | Sebastian Feustel</title>
+    <meta name="description" content="Datenschutzerklärung für www.sebastian-feustel.de" />
+    <meta name="robots" content="noindex, follow" />
+    <meta name="theme-color" content="#ffffff" />
+
+    <link rel="icon" type="image/png" sizes="64x64" href="/favicon.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+
+    <script>
+      (function () {
+        try {
+          var theme = localStorage.getItem('theme');
+          var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+          var shouldUseDark = theme === 'dark' || (!theme && prefersDark);
+          document.documentElement.classList.toggle('dark', shouldUseDark);
+        } catch (e) { /* noop */ }
+      })();
+    </script>
+  </head>
+  <body>
+    <div class="relative overflow-clip bg-white dark:bg-gray-900 text-gray-900 dark:text-white transition-colors duration-300 min-h-screen">
+      <skip-link></skip-link>
+      <site-navbar></site-navbar>
+      <main id="main" tabindex="-1" class="focus:outline-none">
+        <privacy-policy></privacy-policy>
+      </main>
+      <site-footer></site-footer>
+    </div>
+    <noscript>
+      <h1>Datenschutzerklärung</h1>
+      <p>Zur Anzeige der vollständigen Datenschutzerklärung wird JavaScript benötigt. Du kannst sie auch per E-Mail anfordern:</p>
+      <p>Sebastian Feustel, <a href="mailto:sebastian@hackwiki.de">sebastian@hackwiki.de</a></p>
+    </noscript>
+    <script type="module" src="/src/privacy.ts"></script>
+  </body>
+</html>
